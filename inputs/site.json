@@ -1,0 +1,93 @@
+{
+  "devices": {
+    "d1": {
+      "board": "mk1",
+      "point": "west",
+      "gw": "gw-a"
+    },
+    "d2": {
+      "board": "mk1",
+      "point": "west",
+      "gw": "gw-a"
+    },
+    "d3": {
+      "board": "mk2",
+      "point": "east",
+      "gw": "gw-a"
+    },
+    "d4": {
+      "board": "mk2",
+      "point": "east",
+      "gw": "gw-b"
+    },
+    "d5": {
+      "board": "mk1",
+      "point": "west",
+      "gw": "gw-b"
+    }
+  },
+  "gateways": {
+    "gw-a": {
+      "slots": 2,
+      "enabled": [
+        "v1"
+      ]
+    },
+    "gw-b": {
+      "slots": 2,
+      "enabled": [
+        "v1"
+      ]
+    }
+  },
+  "coverage": {
+    "west": 2,
+    "east": 1
+  },
+  "min_charge": 48,
+  "trial_ms": 580,
+  "windows": [
+    [
+      20,
+      900
+    ],
+    [
+      1050,
+      2600
+    ]
+  ],
+  "manifest": {
+    "delta-a": {
+      "file": "artifacts/mk1.delta",
+      "board": "mk1",
+      "base": "1.2",
+      "to": "2.0",
+      "wire": "v2",
+      "bytes": 22,
+      "sha256": "6650df51dd451d917968789f82760dd5ca10de818027e1ce420b9986c8bf0f4e"
+    },
+    "full-a": {
+      "file": "artifacts/mk1.full",
+      "board": "mk1",
+      "base": null,
+      "to": "2.0",
+      "wire": "v2",
+      "bytes": 25,
+      "sha256": "2c4808f046a67e191eb683c141fc5ff1f6b63a7fcf94a18edfd072f228fd3c33"
+    },
+    "full-b": {
+      "file": "artifacts/mk2.full",
+      "board": "mk2",
+      "base": null,
+      "to": "2.1",
+      "wire": "v3",
+      "bytes": 25,
+      "sha256": "ba11481aed0c67287ec5b85626a1d7614f4d94cc8078e021bafb5bf3b3cd1660"
+    }
+  },
+  "files": {
+    "artifacts/mk1.delta": "6650df51dd451d917968789f82760dd5ca10de818027e1ce420b9986c8bf0f4e",
+    "artifacts/mk1.full": "2c4808f046a67e191eb683c141fc5ff1f6b63a7fcf94a18edfd072f228fd3c33",
+    "artifacts/mk2.full": "ba11481aed0c67287ec5b85626a1d7614f4d94cc8078e021bafb5bf3b3cd1660"
+  }
+}

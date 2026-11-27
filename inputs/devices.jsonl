@@ -1,0 +1,20 @@
+{"received": 1, "kind": "boot", "source": "d1", "data": {"boot": "b0", "version": "1.2", "slot": "A", "charge": 67, "wire": "v1"}}
+{"received": 2, "kind": "boot", "source": "d2", "data": {"boot": "b0", "version": "1.1", "slot": "A", "charge": 75, "wire": "v1"}}
+{"received": 3, "kind": "boot", "source": "d3", "data": {"boot": "b0", "version": "1.4", "slot": "A", "charge": 32, "wire": "v1"}}
+{"received": 4, "kind": "boot", "source": "d4", "data": {"boot": "b0", "version": "1.4", "slot": "A", "charge": 86, "wire": "v1"}}
+{"received": 5, "kind": "boot", "source": "d5", "data": {"boot": "b0", "version": "1.2", "slot": "A", "charge": 66, "wire": "v1"}}
+{"received": 22, "kind": "order", "source": "desk", "data": {"id": "W2", "targets": ["d1", "d2", "d5"], "artifacts": ["delta-a", "full-a"]}}
+{"received": 24, "kind": "order", "source": "desk", "data": {"id": "E3", "targets": ["d3", "d4"], "artifacts": ["full-b"]}}
+{"received": 120, "kind": "chunk", "source": "d1", "data": {"id": "W2", "artifact": "delta-a", "session": "x1", "start": 0, "end": 4}}
+{"received": 150, "kind": "disconnect", "source": "d1", "data": {"session": "x1"}}
+{"received": 201, "kind": "chunk", "source": "d1", "data": {"id": "W2", "artifact": "delta-a", "session": "x2", "start": 4, "end": 9}}
+{"received": 227, "kind": "boot", "source": "d2", "data": {"boot": "b1", "version": "1.3", "slot": "A", "charge": 65, "wire": "v1"}}
+{"received": 248, "kind": "chunk", "source": "d2", "data": {"id": "W2", "artifact": "full-a", "session": "x3", "start": 0, "end": 9}}
+{"received": 320, "kind": "gateway_applied", "source": "gw-a", "data": {"gen": 4, "enabled": ["v1", "v2"]}}
+{"received": 437, "kind": "boot", "source": "d1", "data": {"boot": "b1", "version": "2.0", "slot": "B", "charge": 62, "trial": "W2", "previous": "b0", "wire": "v2"}}
+{"received": 452, "kind": "measurement", "source": "gw-a", "data": {"node": "d1", "boot": "b0", "seq": 1, "wire": "v1", "value": 37, "sampled": 191}}
+{"received": 485, "kind": "measurement", "source": "gw-b", "data": {"node": "d4", "boot": "b0", "seq": 24, "wire": "v1", "value": 41, "sampled": 470}}
+{"received": 512, "kind": "withdraw", "source": "desk", "data": {"id": "W2"}}
+{"received": 805, "kind": "measurement", "source": "gw-a", "data": {"node": "d1", "boot": "b1", "seq": 1, "wire": "v2", "value": 37, "sampled": 503}}
+{"received": 1088, "kind": "boot", "source": "d1", "data": {"boot": "b2", "version": "1.2", "slot": "A", "charge": 55, "previous": "b1", "wire": "v1"}}
+{"received": 1120, "kind": "measurement", "source": "gw-a", "data": {"node": "d1", "boot": "b2", "seq": 1, "wire": "v1", "value": 38, "sampled": 1090}}
